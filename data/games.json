@@ -1,5 +1,611 @@
 {
-  "updated_at": null,
-  "source": "RAWG",
-  "results": []
+  "updated_at": "2026-12-16T15:03:10.788346+00:00",
+  "source": "Steam Storefront (no API key required)",
+  "results": [
+    {
+      "id": 4165910,
+      "name": "Steam Machine",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
+      "genres": [
+        "Top Sellers"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4165910"
+    },
+    {
+      "id": 5246700,
+      "name": "Defilade",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+      "genres": [
+        "Top Sellers"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5246700"
+    },
+    {
+      "id": 4165890,
+      "name": "Steam Frame",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165890/866449b5fb3696b4c869e954c1e98d1e19df0721/header.jpg?t=1793923703",
+      "genres": [
+        "Top Sellers"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4165890"
+    },
+    {
+      "id": 1675200,
+      "name": "Steam Deck",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675200/4c51ecfd17183d45c466ad78f5fdb92920e6224d/header.jpg?t=1781214136",
+      "genres": [
+        "Top Sellers"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/1675200"
+    },
+    {
+      "id": 2550670,
+      "name": "Steam Deck - Valve Certified Refurbished",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2550670/header.jpg?t=1691514419",
+      "genres": [
+        "Top Sellers"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/2550670"
+    },
+    {
+      "id": 4207640,
+      "name": "Street Vendor's Journey",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4207640/4700029d72ed9165739f3ab64c8c80c52db7cccd/header.jpg?t=1797429899",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4207640"
+    },
+    {
+      "id": 4631260,
+      "name": "Slay the GoblinZ",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4631260/e076fa761c3f3b4a828427f2f6f341ea7129d3b2/header.jpg?t=1797432555",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4631260"
+    },
+    {
+      "id": 5574450,
+      "name": "Cozy Holiday 2",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574450/cc5259e13ebc4612dbb5a69548c9ca9e96806491/header.jpg?t=1797429687",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5574450"
+    },
+    {
+      "id": 3137010,
+      "name": "Meat Engine",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137010/e811d3dd6ff8561acb442fb793bd72f2e8345081/header.jpg?t=1797429625",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3137010"
+    },
+    {
+      "id": 5491580,
+      "name": "Oink & Coin",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5491580/7e5ae807b82d024eedf46fb8204a3938cd268a4d/header.jpg?t=1797429222",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5491580"
+    },
+    {
+      "id": 5649750,
+      "name": "Necropolis",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649750/f8d26cb030e422ec2261daecced3c41d0ebf5bd2/header.jpg?t=1797426681",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5649750"
+    },
+    {
+      "id": 5522120,
+      "name": "Bumper Face",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522120/9aade91a69439119dc21b2b26960a064269f9e70/header.jpg?t=1797426109",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5522120"
+    },
+    {
+      "id": 5511350,
+      "name": "Broken Arrow: War on Air",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5511350/e8e1e03b811f00d9af66d97f0673665fbc467abf/header.jpg?t=1797426028",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5511350"
+    },
+    {
+      "id": 5574720,
+      "name": "Church Tycoon",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5574720/e3243e9711633809d402fa55eee94a4f5966ea83/header.jpg?t=1797425945",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5574720"
+    },
+    {
+      "id": 5381570,
+      "name": "Scrapmiles",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381570/fa47c619c30f42127192ef3744685f9444a2a348/header.jpg?t=1797425219",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5381570"
+    },
+    {
+      "id": 5625040,
+      "name": "Rampbound",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625040/b28a3f1d7988ecc33b10a8050d12ad243f00523b/header.jpg?t=1797424490",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5625040"
+    },
+    {
+      "id": 5418500,
+      "name": "Kingdom Cometh",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418500/3d739bb9f19cda255f0cc042930a7aeb70ca7a85/header.jpg?t=1797422637",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5418500"
+    },
+    {
+      "id": 3266940,
+      "name": "Visual Novel Toolbar",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3266940/38ca5c86c208cd1ac44ca61b0fa8df6660b94eb2/header.jpg?t=1797419125",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3266940"
+    },
+    {
+      "id": 5631190,
+      "name": "Eastenberg's Library",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631190/b88d7961d87d770651fe681095c8c42ffc54f1f6/header.jpg?t=1797418857",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5631190"
+    },
+    {
+      "id": 5581690,
+      "name": "Doodle Survivors",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5581690/3f52cb80ecedae3bac409793ee76e535cedaf59c/header.jpg?t=1797417637",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5581690"
+    },
+    {
+      "id": 5644150,
+      "name": "Silent Incursion",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644150/da936caf088f5a06ed931fbe137fdea512fead23/header.jpg?t=1797417039",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5644150"
+    },
+    {
+      "id": 5180170,
+      "name": "Chatt0",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5180170/fa46c01a66a6acbf14cb51b80378312264165915/header.jpg?t=1797415661",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5180170"
+    },
+    {
+      "id": 4237680,
+      "name": "Gulovacka",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4237680/9af41f987a1caf4adbb16f30e54ebcf4fe1359cf/header.jpg?t=1797415076",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4237680"
+    },
+    {
+      "id": 5769960,
+      "name": "Desktop Ranch",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769960/ea387c0319704e562ca41367b499a11420fbf291/header.jpg?t=1797411816",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5769960"
+    },
+    {
+      "id": 5029600,
+      "name": "XXL WOOFIA",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5029600/ab1e97a54fc60a4cf1128902d80a3d524567b404/header.jpg?t=1797411646",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5029600"
+    },
+    {
+      "id": 5650730,
+      "name": "Mind My Mines",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5650730/a9b468af3e1787573f3af14666ae3ded3c797107/header.jpg?t=1797411628",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5650730"
+    },
+    {
+      "id": 4753720,
+      "name": "Parallax Blue",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4753720/cad8474903e41f4e88f83492e22de3d50f095cc0/header.jpg?t=1797411228",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4753720"
+    },
+    {
+      "id": 5785390,
+      "name": "War Thunder – F-4F KWS LV WTD 61 Pack",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785390/4f060c1138e089804203befb2e5f2f2b58c93b18/header.jpg?t=1797413038",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5785390"
+    },
+    {
+      "id": 5785380,
+      "name": "War Thunder – MiG-29M2 Pack",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785380/ddecbdf0b15358a697ab55d54b9045bdb1ad1435/header.jpg?t=1797413049",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5785380"
+    },
+    {
+      "id": 5627550,
+      "name": "Tower of Trials and Wishes",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5627550/fd99ad0d507b0de61eabaa15edb25c38187b7d79/header.jpg?t=1797410345",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5627550"
+    },
+    {
+      "id": 3584730,
+      "name": "Alexus 2040",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3584730/f647681876e232bbd2951274732bc7dd5aa38467/header.jpg?t=1797409560",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3584730"
+    },
+    {
+      "id": 4835290,
+      "name": "Our Light Affliction: Spider's Covenant",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4835290/4be29cfd3c1af5b34eee46f0825b81ee9989ee20/header.jpg?t=1797408728",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4835290"
+    },
+    {
+      "id": 5653080,
+      "name": "They Came For The Pastries",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653080/264c878f355feb4bf12f9c35513bce5e0bd6a197/header.jpg?t=1797408578",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5653080"
+    },
+    {
+      "id": 5660140,
+      "name": "RIM: Rendered Image Metadata",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5660140/4f1ffe59943e2b2ff8842075a8a6cd6d7757beac/header.jpg?t=1797408156",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5660140"
+    },
+    {
+      "id": 4400730,
+      "name": "Desktop Pet Band",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4400730/80f1b297a43308d9001ccc90f6aa10f5f8b639cc/header.jpg?t=1797406142",
+      "genres": [
+        "New Releases"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4400730"
+    },
+    {
+      "id": 5609150,
+      "name": "Earth-ish",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609150/d66e99bce31e1a04110d464d40b6b68953ae64fb/header.jpg?t=1797163079",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5609150"
+    },
+    {
+      "id": 4668940,
+      "name": "SUPER ARABIAN",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4668940/fce90b3b91c6bea5f9b1211986a57776c02dddaa/header.jpg?t=1797227272",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4668940"
+    },
+    {
+      "id": 5129740,
+      "name": "ikki",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129740/1862b13c09616387401e8b6cdb69ac1358ddcef5/header.jpg?t=1797227246",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5129740"
+    },
+    {
+      "id": 5845790,
+      "name": "時を診る猫・前史 体験版",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845790/f3379237c7bc5c54c65c8cfdd2e94758faa15335/header.jpg?t=1797052393",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5845790"
+    },
+    {
+      "id": 2845310,
+      "name": "Hoodies Squad: Alcoholypse",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2845310/66f059e65b54f753eb3e70c898c4c61e49872573/header.jpg?t=1797433138",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/2845310"
+    },
+    {
+      "id": 3405080,
+      "name": "Smile Thief",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405080/header.jpg?t=1797431353",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3405080"
+    },
+    {
+      "id": 4996130,
+      "name": "The Mystery of Atlantis",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996130/2c81ab9dd429eee827c76875b42154a234f19e0e/header.jpg?t=1797227256",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4996130"
+    },
+    {
+      "id": 5455430,
+      "name": "Let It Snow",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5455430/accc8dbf5d74d330cfac011d9d42962e0c631c38/header.jpg?t=1797433248",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5455430"
+    },
+    {
+      "id": 5099420,
+      "name": "THE FIRST ZOMBIE",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099420/4776521c87ef3eda8cd0e6e7c6a0cc2a6b79a513/header.jpg?t=1797109286",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5099420"
+    },
+    {
+      "id": 5129750,
+      "name": "MAHARAJA",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129750/22225de4d5287e414b7a967653d4b53eadcc88b8/header.jpg?t=1797227244",
+      "genres": [
+        "Coming Soon"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5129750"
+    },
+    {
+      "id": 2288340,
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/2288340"
+    },
+    {
+      "id": 3156770,
+      "name": "Witchfire",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3156770"
+    },
+    {
+      "id": 5275590,
+      "name": "Dirt Town",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5275590"
+    },
+    {
+      "id": 1888160,
+      "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/1888160"
+    },
+    {
+      "id": 3764200,
+      "name": "Resident Evil Requiem",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3764200"
+    },
+    {
+      "id": 3768760,
+      "name": "007 First Light",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3768760"
+    },
+    {
+      "id": 3065800,
+      "name": "Marathon",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1797357696",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3065800"
+    },
+    {
+      "id": 1799840,
+      "name": "Queen's Domain",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1796296483",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/1799840"
+    },
+    {
+      "id": 3585490,
+      "name": "Standard Procedures",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3585490"
+    },
+    {
+      "id": 3797790,
+      "name": "Abyssal Lapidary",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797241545",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3797790"
+    }
+  ]
 }
