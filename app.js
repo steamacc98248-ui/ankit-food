@@ -1,39 +1,77 @@
 const gameSearch = document.getElementById('game-search');
-const gameCards = [...document.querySelectorAll('.game-card')];
+const gameGrid = document.getElementById('games-grid');
 const filters = [...document.querySelectorAll('.filter')];
-const emptyState = document.getElementById('game-empty');
+let games = [];
 let activeFilter = 'all';
 
-function filterGames() {
+function renderGames() {
   const query = gameSearch.value.trim().toLowerCase();
-  let visible = 0;
-  gameCards.forEach(card => {
-    const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
-    const matchesSearch = card.dataset.name.includes(query) || card.textContent.toLowerCase().includes(query);
-    const show = matchesCategory && matchesSearch;
-    card.hidden = !show;
-    if (show) visible++;
+  const shown = games.filter(game => {
+    const text = (game.name + ' ' + (game.genres || []).join(' ')).toLowerCase();
+    const category = (game.category || 'all').toLowerCase();
+    return (activeFilter === 'all' || category === activeFilter) && text.includes(query);
   });
-  emptyState.hidden = visible !== 0;
+  gameGrid.innerHTML = '';
+  shown.forEach(game => {
+    const card = document.createElement('article');
+    card.className = 'game-card';
+    const art = document.createElement('div');
+    art.className = 'game-art game-art-live';
+    if (game.background_image) art.style.backgroundImage = 'linear-gradient(0deg,#10151bd9,#10151b30),url("' + game.background_image + '")';
+    const number = document.createElement('span'); number.className = 'game-number'; number.textContent = 'GAME / ' + game.id;
+    const tag = document.createElement('span'); tag.className = 'game-tag'; tag.textContent = (game.genres || ['GAME']).slice(0,2).join(' · ').toUpperCase();
+    art.append(number,tag);
+    const body = document.createElement('div'); body.className = 'card-body';
+    const info = document.createElement('div'); const title = document.createElement('h3'); title.textContent = game.name;
+    const detail = document.createElement('p'); detail.textContent = game.released ? 'Released ' + game.released : 'Game database';
+    info.append(title,detail);
+    const link = document.createElement('a'); link.className = 'arrow-circle'; link.href = game.url || '#'; link.target = '_blank'; link.rel = 'noopener'; link.textContent = '↗';
+    body.append(info,link); card.append(art,body); gameGrid.append(card);
+  });
+  if (!shown.length) {
+    const note = document.createElement('p'); note.className = 'loading-state';
+    note.textContent = games.length ? 'No games match your search.' : 'The game database has not synced yet.';
+    gameGrid.append(note);
+  }
+}
+async function loadGames() {
+  try { const response = await fetch('data/games.json'); if (!response.ok) throw new Error('Not synced'); const data = await response.json(); games = data.results || []; }
+  catch (error) { games = []; }
+  renderGames();
 }
 filters.forEach(button => button.addEventListener('click', () => {
   filters.forEach(item => item.classList.toggle('active', item === button));
   activeFilter = button.dataset.filter;
-  filterGames();
+  renderGames();
 }));
-gameSearch.addEventListener('input', filterGames);
+gameSearch.addEventListener('input', renderGames);
+loadGames();
 
-document.getElementById('focus-search').addEventListener('click', () => {
-  document.getElementById('games').scrollIntoView({behavior:'smooth'});
-  setTimeout(() => gameSearch.focus(), 350);
-});
-document.addEventListener('keydown', event => {
-  if (event.key === '/' && !['INPUT','TEXTAREA'].includes(document.activeElement.tagName)) {
-    event.preventDefault();
-    document.getElementById('games').scrollIntoView({behavior:'smooth'});
-    setTimeout(() => gameSearch.focus(), 350);
+async function loadNews() {
+  const grid = document.getElementById('news-grid');
+  if (!grid) return;
+  try {
+    const response = await fetch('data/news.json');
+    if (!response.ok) throw new Error('Not synced');
+    const data = await response.json();
+    grid.innerHTML = '';
+    (data.articles || []).slice(0,9).forEach(article => {
+      const card = document.createElement('article'); card.className = 'news-card';
+      const meta = document.createElement('div'); meta.className = 'news-meta';
+      const source = document.createElement('span'); source.textContent = article.source || 'Gaming news';
+      const date = document.createElement('time'); date.textContent = article.published ? new Date(article.published).toLocaleDateString() : '';
+      meta.append(source,date);
+      const title = document.createElement('h3'); title.textContent = article.title;
+      const summary = document.createElement('p'); summary.textContent = article.summary || 'Read the full story at the original source.';
+      const link = document.createElement('a'); link.className = 'text-link'; link.href = article.url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'Read story ↗';
+      card.append(meta,title,summary,link); grid.append(card);
+    });
+    if (!grid.children.length) throw new Error('No stories');
+  } catch (error) {
+    grid.innerHTML = '<p class="loading-state">Gaming news will appear after the first automatic sync.</p>';
   }
-});
+}
+loadNews();
 
 const menuToggle = document.getElementById('menu-toggle');
 const nav = document.querySelector('.main-nav');
