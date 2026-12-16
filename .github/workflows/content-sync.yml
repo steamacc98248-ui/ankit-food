@@ -29,6 +29,7 @@ jobs:
           git add data/games.json data/news.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh gaming data and news"
+            git pull --rebase origin main
             git push
           else
             echo "No content changes to publish."
