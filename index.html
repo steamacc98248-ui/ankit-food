@@ -9,12 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/game-circuit-logo.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="announcement"><span class="live-dot"></span> THE GAMING COMMUNITY, CONNECTED <span class="announcement-sep">/</span> <span class="muted">WELCOME TO GAME CIRCUIT</span></div>
   <header class="site-header">
-    <a class="brand" href="#" aria-label="Game Circuit home"><span class="brand-mark">G<span>C</span></span><span class="brand-name">GAME<span>CIRCUIT</span></span></a>
+    <a class="brand" href="#" aria-label="Game Circuit home"><img class="brand-logo" src="assets/game-circuit-logo.svg" alt="Game Circuit"></a>
     <nav class="main-nav" aria-label="Main navigation">
       <a class="active" href="#discover">Discover</a><a href="#games">Games</a><a href="#news">News</a><a href="#creators">Creators</a><a href="#reports">Reports & fixes</a>
     </nav>
@@ -57,7 +58,7 @@
     <section class="join-strip"><div><div class="eyebrow">THE NEXT MOVE IS YOURS</div><h2>Don't just play the game.<br><span>Be part of it.</span></h2></div><button class="button button-light" id="open-report-join">Join the conversation <span>↗</span></button></section>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="#"><span class="brand-mark">G<span>C</span></span><span class="brand-name">GAME<span>CIRCUIT</span></span></a><p>Everything Gaming. One Community.</p><span class="footer-copy">© <span id="year"></span> GAME CIRCUIT. BUILT FOR PLAYERS.</span></footer>
+  <footer class="site-footer"><a class="brand" href="#"><img class="brand-logo" src="assets/game-circuit-logo.svg" alt="Game Circuit"></a><p>Everything Gaming. One Community.</p><span class="footer-copy">© <span id="year"></span> GAME CIRCUIT. BUILT FOR PLAYERS.</span></footer>
 
   <dialog id="report-dialog" class="report-dialog"><form id="report-form"><div class="dialog-head"><div><div class="eyebrow">COMMUNITY CONTRIBUTION</div><h2>Report an <span>issue.</span></h2></div><button type="button" class="dialog-close" id="close-report" aria-label="Close">×</button></div><label for="report-title">What's happening?</label><input id="report-title" name="title" required maxlength="90" placeholder="e.g. Game crashes after launch"><label for="report-game">Game or platform</label><input id="report-game" name="game" required maxlength="50" placeholder="e.g. Valorant / PC"><label for="report-details">Details</label><textarea id="report-details" name="details" required maxlength="600" rows="4" placeholder="Tell the community what happened and what you've tried..."></textarea><button class="button" type="submit">Submit report <span>↗</span></button><p class="form-note">Demo mode: reports are saved only in this browser, not sent to a public server.</p><p class="form-success" id="form-success" hidden>Report saved in this browser. Thanks for contributing!</p></form></dialog>
   <script src="app.js"></script>
