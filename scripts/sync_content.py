@@ -58,12 +58,25 @@ def sync_news():
             for item in root.findall(".//item")[:20]:
                 title = clean_html(item.findtext("title"))
                 link = (item.findtext("link") or "").strip()
-                summary = clean_html(item.findtext("description"))[:260]
+                description_raw = item.findtext("description") or ""
+                summary = clean_html(description_raw)[:260]
+                image_url = ""
+                media = item.find("{http://search.yahoo.com/mrss/}content")
+                if media is not None:
+                    image_url = media.attrib.get("url", "")
+                if not image_url:
+                    enclosure = item.find("enclosure")
+                    if enclosure is not None and enclosure.attrib.get("type", "").startswith("image/"):
+                        image_url = enclosure.attrib.get("url", "")
+                if not image_url:
+                    match = re.search(r'<img[^>]+src="([^"]+)"', description_raw, re.IGNORECASE)
+                    if match:
+                        image_url = match.group(1)
                 published = item.findtext("pubDate") or ""
                 if not title or not link or link in seen:
                     continue
                 seen.add(link)
-                articles.append({"title": title, "url": link, "summary": summary, "source": source, "published": published})
+                articles.append({"title": title, "url": link, "summary": summary, "source": source, "published": published, "image": image_url})
         except Exception as error:
             print("Could not read", source, "feed:", error)
     articles.sort(key=lambda x: x.get("published", ""), reverse=True)
