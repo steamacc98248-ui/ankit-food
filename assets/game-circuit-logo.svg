@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 112" role="img" aria-labelledby="title">
+<title id="title">Game Circuit</title>
+<defs><linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d0ff72"/><stop offset="1" stop-color="#8ee51e"/></linearGradient></defs>
+<g transform="translate(8 8)">
+  <circle cx="48" cy="48" r="43" fill="none" stroke="url(#green)" stroke-width="5"/>
+  <path d="M67 28a27 27 0 1 0 8 25H52V42h38v9a42 42 0 1 1-12-31" fill="#f5f7f2"/>
+  <path d="M18 57c2-12 8-17 17-15l9 3 9-3c9-2 15 3 17 15l2 12c1 7-7 10-12 5l-9-9H37l-9 9c-5 5-13 2-12-5z" fill="#0b0d10" stroke="url(#green)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M34 49v14M27 56h14" stroke="#f5f7f2" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="58" cy="53" r="3.5" fill="#b6ff3b"/><circle cx="66" cy="60" r="3.5" fill="#b6ff3b"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="800">
+  <text x="116" y="56" font-size="42" letter-spacing="1.2" fill="#f4f6f2">GAME</text>
+  <text x="116" y="96" font-size="42" letter-spacing="1.2" fill="url(#green)">CIRCUIT</text>
+</g>
+<path d="M399 25h100M399 102h100" stroke="#b6ff3b" stroke-width="2" opacity=".8"/>
+</svg>
