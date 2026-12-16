@@ -7,7 +7,7 @@ on:
       - "scripts/sync_content.py"
       - ".github/workflows/content-sync.yml"
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 0 * * *"
 
 permissions:
   contents: write
