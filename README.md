@@ -14,9 +14,9 @@ A responsive gaming discovery and community site with automatically refreshed ga
 
 ## Automatic content updates
 
-A GitHub Actions workflow at `.github/workflows/content-sync.yml` runs every six hours and can also be started manually. It refreshes:
+A GitHub Actions workflow at `.github/workflows/content-sync.yml` runs once every 24 hours at 00:17 UTC (05:47 Nepal time) and can also be started manually. It refreshes:
 - Game metadata and cover artwork from RAWG
-- Gaming news headlines and links from RSS feeds
+- Gaming news headlines, summaries, publication dates, images (when supplied), and links from RSS feeds
 
 ### One-time setup: add the RAWG API key
 1. Open the repository on GitHub: https://github.com/steamacc98248-ui/ankit-food
