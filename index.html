@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0d10">
-  <meta name="description" content="Game Circuit — everything gaming, one community. Discover games, creators, clips, reports and fixes.">
+  <meta name="description" content="Game Circuit — everything gaming, one community. Discover games, gaming news, creators, reports and fixes.">
   <title>Game Circuit — Everything Gaming. One Community.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +16,7 @@
   <header class="site-header">
     <a class="brand" href="#" aria-label="Game Circuit home"><span class="brand-mark">G<span>C</span></span><span class="brand-name">GAME<span>CIRCUIT</span></span></a>
     <nav class="main-nav" aria-label="Main navigation">
-      <a class="active" href="#discover">Discover</a><a href="#games">Games</a><a href="#creators">News</a><a href="#creators">Creators</a><a href="#reports">Reports & fixes</a>
+      <a class="active" href="#discover">Discover</a><a href="#games">Games</a><a href="#news">News</a><a href="#creators">News</a><a href="#creators">Creators</a><a href="#reports">Reports & fixes</a>
     </nav>
     <div class="header-actions"><button class="search-trigger" id="focus-search" aria-label="Focus search">⌕ <span>Search</span><kbd>/</kbd></button><button class="button button-small" id="open-report">＋ Submit a report</button><button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button></div>
   </header>
@@ -43,12 +43,7 @@
     <section class="section" id="games">
       <div class="section-heading"><div><div class="eyebrow">01 / THE PLAYLIST</div><h2>Find your next <span>obsession.</span></h2></div><a class="text-link" href="#games-grid">Explore games <span>↗</span></a></div>
       <div class="filter-row"><div class="filters" id="game-filters"><button class="filter active" data-filter="all">All games</button><button class="filter" data-filter="action">Action</button><button class="filter" data-filter="competitive">Competitive</button><button class="filter" data-filter="adventure">Adventure</button></div><label class="search-box"><span>⌕</span><input id="game-search" type="search" placeholder="Search games..." aria-label="Search games"></label></div>
-      <div class="game-grid" id="games-grid">
-        <article class="game-card game-valorant" data-category="competitive" data-name="valorant"><div class="game-art"><span class="game-number">GC / 001</span><span class="game-symbol">V</span><span class="game-tag">TACTICAL FPS</span></div><div class="card-body"><div><h3>VALORANT</h3><p>Precision. Strategy. Clutch.</p></div><span class="arrow-circle">↗</span></div></article>
-        <article class="game-card game-minecraft" data-category="adventure" data-name="minecraft"><div class="game-art"><span class="game-number">GC / 002</span><span class="game-symbol">▦</span><span class="game-tag">SANDBOX</span></div><div class="card-body"><div><h3>MINECRAFT</h3><p>Build beyond limits.</p></div><span class="arrow-circle">↗</span></div></article>
-        <article class="game-card game-fortnite" data-category="competitive" data-name="fortnite"><div class="game-art"><span class="game-number">GC / 003</span><span class="game-symbol">✦</span><span class="game-tag">BATTLE ROYALE</span></div><div class="card-body"><div><h3>FORTNITE</h3><p>Drop in. Stand out.</p></div><span class="arrow-circle">↗</span></div></article>
-        <article class="game-card game-gta" data-category="action" data-name="grand theft auto gta v"><div class="game-art"><span class="game-number">GC / 004</span><span class="game-symbol">V</span><span class="game-tag">OPEN WORLD</span></div><div class="card-body"><div><h3>GTA V</h3><p>Los Santos never sleeps.</p></div><span class="arrow-circle">↗</span></div></article>
-      </div>
+      <div class="game-grid" id="games-grid"><p class="loading-state">Loading game database…</p></div>
       <p class="empty-state" id="game-empty" hidden>No games found. Try another search.</p>
     </section>
 
