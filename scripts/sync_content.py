@@ -20,14 +20,21 @@ def get(url):
 
 def clean_html(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
-    return re.sub(r"\s+", " ", unescape(value)).strip()
+    return re.sub(r"\\s+", " ", unescape(value)).strip()
 
-def sync_games():
-    key = os.environ.get("RAWG_API_KEY")
-    if not key:
-        print("RAWG_API_KEY is not configured; leaving game data unchanged.")
-        return
-    query = urllib.parse.urlencode({"key": key, "ordering": "-added", "page_size": 24})
+def save_games(results, source):
+    payload = {
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "source": source,
+        "results": results
+    }
+    (DATA / "games.json").write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    print("Synced", len(results), "games from", source + ".")
+
+def sync_games_rawg(key):
+    query = urllib.parse.urlencode({"key": key, "ordering": "-added", "page_size": 40})
     payload = json.loads(get("https://api.rawg.io/api/games?" + query))
     results = []
     for game in payload.get("results", []):
@@ -43,8 +50,50 @@ def sync_games():
             "category": category,
             "url": game.get("website") or ("https://rawg.io/games/" + str(game.get("slug", "")))
         })
-    (DATA / "games.json").write_text(json.dumps({"updated_at": datetime.now(timezone.utc).isoformat(), "source": "RAWG", "results": results}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("Synced", len(results), "games from RAWG.")
+    if not results:
+        raise RuntimeError("RAWG returned no games")
+    save_games(results, "RAWG")
+
+def sync_games_steam():
+    # Steam's public storefront feed does not require an API key.
+    url = "https://store.steampowered.com/api/featuredcategories/?cc=us&l=english"
+    payload = json.loads(get(url))
+    results, seen = [], set()
+    sections = ("top_sellers", "new_releases", "coming_soon", "specials")
+    for section in sections:
+        for game in payload.get(section, {}).get("items", []):
+            app_id = game.get("id")
+            name = game.get("name")
+            if not app_id or not name or app_id in seen:
+                continue
+            seen.add(app_id)
+            results.append({
+                "id": app_id,
+                "name": name,
+                "released": None,
+                "background_image": game.get("header_image"),
+                "genres": [section.replace("_", " ").title()],
+                "category": "all",
+                "url": game.get("url") or ("https://store.steampowered.com/app/" + str(app_id))
+            })
+    if not results:
+        raise RuntimeError("Steam storefront returned no featured games")
+    save_games(results[:60], "Steam Storefront (no API key required)")
+
+def sync_games():
+    key = os.environ.get("RAWG_API_KEY", "").strip()
+    if key:
+        try:
+            sync_games_rawg(key)
+            return
+        except Exception as error:
+            print("RAWG sync failed; switching to Steam fallback:", error)
+    else:
+        print("RAWG_API_KEY is not configured; using the free Steam storefront fallback.")
+    try:
+        sync_games_steam()
+    except Exception as error:
+        print("Steam game sync also failed:", error)
 
 def sync_news():
     feeds = [
