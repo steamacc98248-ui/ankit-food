@@ -64,8 +64,28 @@ async function loadNews() {
       const image = document.createElement('img'); image.className = 'news-image'; image.alt = ''; image.loading = 'lazy'; image.src = article.image || 'https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=900&q=75';
       const title = document.createElement('h3'); title.textContent = article.title;
       const summary = document.createElement('p'); summary.textContent = article.summary || 'Read the full story at the original source.';
-      const link = document.createElement('a'); link.className = 'text-link'; link.href = article.url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = 'Read story ↗';
-      card.append(image,meta,title,summary,link); grid.append(card);
+      // Only send readers to the original publisher article, never to a repo or relative URL.
+      let articleUrl = '';
+      try {
+        const parsedUrl = new URL(article.url || '');
+        const host = parsedUrl.hostname.toLowerCase().replace(/^www\\./, '');
+        const allowedHost = host === 'pcgamer.com' || host.endsWith('.pcgamer.com') ||
+          host === 'ign.com' || host.endsWith('.ign.com');
+        if (parsedUrl.protocol === 'https:' && allowedHost) articleUrl = parsedUrl.href;
+      } catch (_) {}
+
+      if (articleUrl) {
+        const link = document.createElement('a');
+        link.className = 'text-link';
+        link.href = articleUrl;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = 'Read more ↗';
+        card.append(image,meta,title,summary,link);
+      } else {
+        card.append(image,meta,title,summary);
+      }
+      grid.append(card);
     });
     if (!grid.children.length) throw new Error('No stories');
   } catch (error) {
