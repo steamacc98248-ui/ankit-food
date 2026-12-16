@@ -2,6 +2,10 @@ name: Sync Game Circuit content
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/sync_content.py"
+      - ".github/workflows/content-sync.yml"
   schedule:
     - cron: "17 */6 * * *"
 
