@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:28:44.250123+00:00",
+  "updated_at": "2026-12-19T05:19:11.126417+00:00",
   "source": "Steam Storefront (no API key required)",
   "results": [
     {
@@ -14,15 +14,15 @@
       "url": "https://store.steampowered.com/app/4165890"
     },
     {
-      "id": 4165910,
-      "name": "Steam Machine",
+      "id": 2406770,
+      "name": "Bodycam",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
       "genres": [
         "Top Sellers"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4165910"
+      "url": "https://store.steampowered.com/app/2406770"
     },
     {
       "id": 1245620,
@@ -36,6 +36,17 @@
       "url": "https://store.steampowered.com/app/1245620"
     },
     {
+      "id": 4165910,
+      "name": "Steam Machine",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4165910/6e3f2fedcd1e7faa80fe3b5c349a62a73dde5d10/header.jpg?t=1794365408",
+      "genres": [
+        "Top Sellers"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4165910"
+    },
+    {
       "id": 1675200,
       "name": "Steam Deck",
       "released": null,
@@ -45,17 +56,6 @@
       ],
       "category": "all",
       "url": "https://store.steampowered.com/app/1675200"
-    },
-    {
-      "id": 2406770,
-      "name": "Bodycam",
-      "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
-      "genres": [
-        "Top Sellers"
-      ],
-      "category": "all",
-      "url": "https://store.steampowered.com/app/2406770"
     },
     {
       "id": 1086940,
@@ -69,444 +69,455 @@
       "url": "https://store.steampowered.com/app/1086940"
     },
     {
-      "id": 4936880,
-      "name": "Cell-Grinder: APOPTOSIS",
+      "id": 5246700,
+      "name": "Defilade",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936880/2814b6507d77aa3d8dd1cb71e6bccd788ee03d7a/header.jpg?t=1797569154",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
+      "genres": [
+        "Top Sellers"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/5246700"
+    },
+    {
+      "id": 5047000,
+      "name": "Carrot Count Sheep",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5047000/d39b3c1650fecccf9ad826dbb6fb8a7f180d8abb/header.jpg?t=1797650584",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4936880"
+      "url": "https://store.steampowered.com/app/5047000"
     },
     {
-      "id": 5052200,
-      "name": "Never Stop Climbing",
+      "id": 5289010,
+      "name": "Awaiting Orders: Machi",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5052200/fa712af2e7bae8e80c53fbb250c3dfaa830586da/header.jpg?t=1797568865",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5289010/60e1259235da0f768aec15a05b635c2cf5010efb/header.jpg?t=1797648126",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5052200"
+      "url": "https://store.steampowered.com/app/5289010"
     },
     {
-      "id": 5476140,
-      "name": "KALAT",
+      "id": 4534500,
+      "name": "GTFOH",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5476140/df4cca2299eda8ac7af3b02e4efa11402c485737/header.jpg?t=1797566604",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534500/97dc287e6ca4bd150ab396dc5a745bb58c36919e/header.jpg?t=1797646427",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5476140"
+      "url": "https://store.steampowered.com/app/4534500"
     },
     {
-      "id": 5604510,
-      "name": "SHARD RUSH",
+      "id": 4293020,
+      "name": "Cousin's Playtime",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5604510/bffb2554d0fec8dfeb2813067147ff35d8d4d098/header.jpg?t=1797565311",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4293020/798a783cad863d6ac6af56121ffdb7279402fc1f/header.jpg?t=1797645006",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5604510"
+      "url": "https://store.steampowered.com/app/4293020"
     },
     {
-      "id": 4234730,
-      "name": "Chuppy Saves the Day",
+      "id": 5305270,
+      "name": "Letters from the Springs",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234730/941c3bd476ab407a8cc7bc914e425cb013c4ed61/header.jpg?t=1797566600",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5305270/acce93eb7cc9ef6d9480f6ed5246f6154fd0fb31/header.jpg?t=1797644784",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4234730"
+      "url": "https://store.steampowered.com/app/5305270"
     },
     {
-      "id": 5484800,
-      "name": "HOMELESS 1999",
+      "id": 5149130,
+      "name": "Whispers from Below",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484800/8bc7d11a55bd130569d01ab3e24984847697e915/header.jpg?t=1797564843",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149130/fac86a591fb013f1671ce4c535b2646dee3ba0eb/header.jpg?t=1797643547",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5484800"
+      "url": "https://store.steampowered.com/app/5149130"
     },
     {
-      "id": 3718890,
-      "name": "Chill with You : Lo-Fi Story - Room & Cozy Activities Expansion",
+      "id": 5478000,
+      "name": "The Somnus Fracture",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3718890/d6d317ee8a05fec14fe389958914dc00e72b5063/header.jpg?t=1797562856",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478000/2f38d2b48d75df9e151c71b797442bcd4b606d71/header.jpg?t=1797643180",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/3718890"
+      "url": "https://store.steampowered.com/app/5478000"
     },
     {
-      "id": 4702750,
-      "name": "Tuxedo",
+      "id": 4799200,
+      "name": "Neophyte Protocol",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4702750/d0fa63a4c166b0c38dae8dba31755dc96a615d1a/header.jpg?t=1797562847",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799200/8c83ac6ff1f2a96e3bdfc6eda5df1a4cf0e5f39d/header.jpg?t=1797641702",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4702750"
+      "url": "https://store.steampowered.com/app/4799200"
     },
     {
-      "id": 4381530,
-      "name": "Space Slinger",
+      "id": 5657820,
+      "name": "101 Dogs Hidden in Cancun",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4381530/0d0e574e2244f435a3099d40171bf21e6f21660a/header.jpg?t=1797562659",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657820/8f69cfa85af69edeadb57489947eb2c938261334/header.jpg?t=1797639867",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4381530"
+      "url": "https://store.steampowered.com/app/5657820"
     },
     {
-      "id": 5422920,
-      "name": "World of Two Worlds",
+      "id": 5163240,
+      "name": "TrackBlitz",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5422920/7e99716436dbec8526b36e6dce37fcd272436240/header.jpg?t=1797561606",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5163240/08905b12b49007ab1d1f45a28e4f3da5cad35c59/header.jpg?t=1797637917",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5422920"
+      "url": "https://store.steampowered.com/app/5163240"
     },
     {
-      "id": 5608650,
-      "name": "Sacrifice in the Other World",
+      "id": 5629950,
+      "name": "The Endgame is ME",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608650/0c9cd05c83d01244775b230a5678199bfc0a8d5c/header.jpg?t=1797559681",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5629950/e526e1742b4ec9bce0d6785a0176c4a9b44d4a39/header.jpg?t=1797641593",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5608650"
+      "url": "https://store.steampowered.com/app/5629950"
     },
     {
-      "id": 3651540,
-      "name": "Peeping Office Worker",
+      "id": 4386140,
+      "name": "Arrow Hell",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3651540/3d870c3398898a066893f64dd20ad2420a2300ff/header.jpg?t=1797569852",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4386140/6076b7335c8e8304c7ee02944d4340df24624a85/header.jpg?t=1797637337",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/3651540"
+      "url": "https://store.steampowered.com/app/4386140"
     },
     {
-      "id": 5409750,
-      "name": "Futa World: When the Innocent Streamer Goes Offline",
+      "id": 4548520,
+      "name": "Neon Syntax",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409750/b59bf03faf61339b1f06b150df099ae0f5378503/header.jpg?t=1797556756",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4548520/795e0ecd8272576069eb98ea664ae3cf26e779a6/header.jpg?t=1797636960",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5409750"
+      "url": "https://store.steampowered.com/app/4548520"
     },
     {
-      "id": 4702440,
-      "name": "Sunder",
+      "id": 5341900,
+      "name": "Click Army",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4702440/29198e01e350b09e17b80c4e1fff9b30f0ff406d/header.jpg?t=1797556452",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5341900/08d6e7e171270df4edbe3575589c0bbf6a3b2135/header.jpg?t=1797635384",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4702440"
+      "url": "https://store.steampowered.com/app/5341900"
     },
     {
-      "id": 5111250,
-      "name": "Rapid Fire Girls - Kemomimi -",
+      "id": 4845370,
+      "name": "STICKBIT",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111250/6b82b6e26842d7c996e8e44b7cec716217d45c85/header.jpg?t=1797555734",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4845370/a4ab5846b5ff350020f9cbb0ec16ae63b498b034/header.jpg?t=1797634215",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5111250"
+      "url": "https://store.steampowered.com/app/4845370"
     },
     {
-      "id": 804280,
-      "name": "Starwake",
+      "id": 5678720,
+      "name": "魔境王",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/804280/48af11017b4c5bb0d204ed3947fb85405de1ec79/header.jpg?t=1797555590",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678720/557c48426eb087f7f4b31a46a6dd9642bb732615/header.jpg?t=1797633785",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/804280"
+      "url": "https://store.steampowered.com/app/5678720"
     },
     {
-      "id": 4939750,
-      "name": "Reaper GoStop",
+      "id": 5662890,
+      "name": "Last Seed",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939750/34f541d00409a059bb382471c05cb7da91adf6d5/header.jpg?t=1797558023",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5662890/4e8c57931ff727d3f18d20c5b433293243062471/header.jpg?t=1797631628",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4939750"
+      "url": "https://store.steampowered.com/app/5662890"
     },
     {
-      "id": 5577210,
-      "name": "StarWing",
+      "id": 5220810,
+      "name": "Beatspan",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577210/adc00f33fc14ba0b8fbe7f1605c37c03b2eda99e/header.jpg?t=1797554553",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5220810/d51ed0b9f0c29c8c4fe896708f92e0c33b351780/header.jpg?t=1797628631",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5577210"
+      "url": "https://store.steampowered.com/app/5220810"
     },
     {
-      "id": 5261300,
-      "name": "Wind and Cannon",
+      "id": 5663130,
+      "name": "Boot Loot",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5261300/0ec0b5a562d25abdd32ae1364d6182fd1f545fb5/header.jpg?t=1797554035",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663130/764fb54744d4dd2dcd032467b714bdbe52465c37/header.jpg?t=1797626716",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5261300"
+      "url": "https://store.steampowered.com/app/5663130"
     },
     {
-      "id": 4637120,
-      "name": "Age of Magellan: Sail the entire Planet",
+      "id": 5640230,
+      "name": "Royal Risk",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4637120/07c4f9d734edef761a6f1f842b6b46a430221a7c/header.jpg?t=1797552403",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640230/3c38660026994a7d30b46d91c94f3113832db3b8/header.jpg?t=1797624546",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4637120"
+      "url": "https://store.steampowered.com/app/5640230"
     },
     {
-      "id": 5475760,
-      "name": "高校野球2100",
+      "id": 5402750,
+      "name": "Number Bound",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5475760/df79a717aa9c16afe26c8b37839569a3c8fe7cbb/header.jpg?t=1797552083",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402750/4bf286ea2f44bb6d5e48160ec45e800dfd488b28/header.jpg?t=1797648344",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5475760"
+      "url": "https://store.steampowered.com/app/5402750"
     },
     {
-      "id": 5642660,
-      "name": "Cupid's Arrow",
+      "id": 5489350,
+      "name": "Galaxy Unwritten",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5642660/5f91b4162c72d5b093a16d42efafa0d7755f8638/header.jpg?t=1797551930",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5489350/96e49bed59ab75c9d1f88c9aba551989a68b1039/header.jpg?t=1797623942",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5642660"
+      "url": "https://store.steampowered.com/app/5489350"
     },
     {
-      "id": 3213350,
-      "name": "Brownie's Adventure: The Final Resolution",
+      "id": 5631920,
+      "name": "Wild Isle: Seasons of Adventure",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3213350/ea7b7973eeed26918f3b196add07ffb0c565b796/header.jpg?t=1797551743",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631920/29ba1ec0071570fdddeefb3ff49e4edd85367d64/header.jpg?t=1797622957",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/3213350"
+      "url": "https://store.steampowered.com/app/5631920"
     },
     {
-      "id": 5442200,
-      "name": "Pizzarian: Tidy Up the Arcane Shop",
+      "id": 5676670,
+      "name": "Questwing",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5442200/a7afcc0290d043ae1db755951931e5457af8d31c/header.jpg?t=1797551675",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676670/18261899d4d6ac0fb4ce8a07efdeef9032026b74/header.jpg?t=1797622303",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5442200"
+      "url": "https://store.steampowered.com/app/5676670"
     },
     {
-      "id": 4442220,
-      "name": "The Altar Boy Adventures",
+      "id": 5480620,
+      "name": "Bitrask",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4442220/203fa6a78d442109dbb47d8518a71031fc18ba84/header.jpg?t=1797551501",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5480620/766bdb18860e1a8a30022dddbc26222d68fd3c56/header.jpg?t=1797622975",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4442220"
+      "url": "https://store.steampowered.com/app/5480620"
     },
     {
-      "id": 5582790,
-      "name": "Competition",
+      "id": 5622990,
+      "name": "Soulbanner",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582790/9465969e4e3e058e4162bc143a502e49c6549f46/header.jpg?t=1797549655",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5622990/fbeaa5222d3763dfdab1894e88d8930676ef3667/header.jpg?t=1797624617",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5582790"
+      "url": "https://store.steampowered.com/app/5622990"
     },
     {
-      "id": 5640040,
-      "name": "SEND’N’CASE",
+      "id": 2633050,
+      "name": "My Little Kitty",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5640040/3fa477c799eb62829adeacd7834cdddcbe746663/header.jpg?t=1797549101",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2633050/98619324869045c409cea1cc7eacf88a268be829/header.jpg?t=1797620798",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5640040"
+      "url": "https://store.steampowered.com/app/2633050"
     },
     {
-      "id": 3074570,
-      "name": "Keena the VoidSlayer",
+      "id": 5644060,
+      "name": "Lost Wallet",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3074570/7785ffc694ab4a3c9287157a47c540dd1ab053b1/header.jpg?t=1797548581",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644060/9b5a2daa52dfb6a9299cc8e9d1210e93e4b37f2d/header.jpg?t=1797620402",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/3074570"
+      "url": "https://store.steampowered.com/app/5644060"
     },
     {
-      "id": 5150270,
-      "name": "Deal Me In",
+      "id": 5187830,
+      "name": "Con-Man",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5150270/4b875b6fe019c9d3142b366edc53eefb5f71d30b/header.jpg?t=1797548172",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5187830/4988f648536b17341f23abac807aaef2ac781212/header.jpg?t=1797620128",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5150270"
+      "url": "https://store.steampowered.com/app/5187830"
     },
     {
-      "id": 4971340,
-      "name": "Wardwell",
+      "id": 5671510,
+      "name": "Brawlmancer",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4971340/51ff685129b7c16006b7fc4cea7f1023849aa89a/header.jpg?t=1797548137",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671510/a48861d30ca405b924cb963fae569c1da4e0a592/header.jpg?t=1797619923",
       "genres": [
         "New Releases"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4971340"
+      "url": "https://store.steampowered.com/app/5671510"
     },
     {
-      "id": 4959710,
-      "name": "Duck Shoot Demo",
+      "id": 2558300,
+      "name": "Netherwyn",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4959710/caca01fec08becf22d91fe4d5712216d26108fe8/header.jpg?t=1791233761",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2558300/261befc33963ca6ba87c40ebafcb9632a359e005/header.jpg?t=1797600639",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4959710"
+      "url": "https://store.steampowered.com/app/2558300"
     },
     {
-      "id": 5513860,
-      "name": "The Fall Demo",
+      "id": 5349490,
+      "name": "Project Bad Apple's AP400: Testing Survey",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5513860/f81fd59246231ef123f3248c11df35952495317b/header.jpg?t=1797144041",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349490/9266e9140f1b4e2851455de08f0f649442a6634d/header.jpg?t=1795646356",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5513860"
+      "url": "https://store.steampowered.com/app/5349490"
     },
     {
-      "id": 3896560,
-      "name": "BLOODSONG: ECLIPSED!",
+      "id": 4503460,
+      "name": "No Face, No Case",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3896560/1eafcd198e6f02b558513e045a101e20b82fdff0/header.jpg?t=1795601343",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4503460/da1e8466b89f8fb21a796bf47b9851968d343b0d/header.jpg?t=1797433538",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/3896560"
+      "url": "https://store.steampowered.com/app/4503460"
     },
     {
-      "id": 5274950,
-      "name": "AeternoBlade II : Infinity TH-Golden Blossom",
+      "id": 5607410,
+      "name": "CRACK TOSS!™",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274950/efb0fd7204f33e961781502efbc6beb76c6e9031/header.jpg?t=1797486000",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607410/b48802d4ad93e97b381533229910a936396eb32f/header.jpg?t=1797643002",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5274950"
+      "url": "https://store.steampowered.com/app/5607410"
     },
     {
-      "id": 4654980,
-      "name": "Bio-Breaker",
+      "id": 4148090,
+      "name": "SpaceRabbit",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4654980/1bd956e35552aed7be800a1c7c8c464658ed84d0/header.jpg?t=1796669060",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4148090/67b3600a3c4d6b09a755a8868284b8f3f77d8d8b/header.jpg?t=1797609413",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/4654980"
+      "url": "https://store.steampowered.com/app/4148090"
     },
     {
-      "id": 3484960,
-      "name": "Ultakia",
+      "id": 5638320,
+      "name": "ぬいぐるみスラッシュ",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3484960/3bf1ef8d4d8632dac736245d2da1eef01b0e020f/header.jpg?t=1797169549",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5638320/673166d08e3f7654506c4e654f13367f2d96c691/header.jpg?t=1797391135",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/3484960"
+      "url": "https://store.steampowered.com/app/5638320"
     },
     {
-      "id": 5769720,
-      "name": "Topplewright Demo",
+      "id": 3934500,
+      "name": "Spheromania",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769720/6a3662d874ca5490e15198d590d40e9a59deff24/header.jpg?t=1797032445",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3934500/09465303eb7316cbf20b058eba050314fce68444/header.jpg?t=1797501471",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5769720"
+      "url": "https://store.steampowered.com/app/3934500"
     },
     {
-      "id": 5493580,
-      "name": "STRIP BUBBLES: Secrets of the Elven Queens",
+      "id": 5527920,
+      "name": "Our University: Student Years Demo",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493580/16dca0d707fdbfddb2f0cd8ae29af59dd309e13e/header.jpg?t=1796224108",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527920/fe84cbec1fb18fa1b86a15543164487dc8223570/header.jpg?t=1797598140",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5493580"
+      "url": "https://store.steampowered.com/app/5527920"
     },
     {
-      "id": 5637070,
-      "name": "Silicon Spin Demo",
+      "id": 5673600,
+      "name": "1,000,000 Zombies",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5637070/2cf9bb80cb55bf620ad654d71606e6d6bffdf345/header.jpg?t=1796391428",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/45f1c42a502de088ae4c9ec3619b66c204c11b75/header.jpg?t=1797597095",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5637070"
+      "url": "https://store.steampowered.com/app/5673600"
     },
     {
-      "id": 5634570,
-      "name": "Seabed Salvage: Idle",
+      "id": 3658350,
+      "name": "Music Studio Tycoon",
       "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634570/1549f4fe6b13558bb78cda406c0423aff5281af3/header.jpg?t=1797229591",
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3658350/189094f0388c4fe7e0d6a827e66bce21ba86b8fa/header.jpg?t=1797369498",
       "genres": [
         "Coming Soon"
       ],
       "category": "all",
-      "url": "https://store.steampowered.com/app/5634570"
+      "url": "https://store.steampowered.com/app/3658350"
     },
     {
       "id": 1091500,
@@ -520,17 +531,6 @@
       "url": "https://store.steampowered.com/app/1091500"
     },
     {
-      "id": 5275590,
-      "name": "Dirt Town",
-      "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "genres": [
-        "Specials"
-      ],
-      "category": "all",
-      "url": "https://store.steampowered.com/app/5275590"
-    },
-    {
       "id": 3764200,
       "name": "Resident Evil Requiem",
       "released": null,
@@ -540,17 +540,6 @@
       ],
       "category": "all",
       "url": "https://store.steampowered.com/app/3764200"
-    },
-    {
-      "id": 2288340,
-      "name": "ACE COMBAT 8: WINGS OF THEVE",
-      "released": null,
-      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
-      "genres": [
-        "Specials"
-      ],
-      "category": "all",
-      "url": "https://store.steampowered.com/app/2288340"
     },
     {
       "id": 1174180,
@@ -573,6 +562,39 @@
       ],
       "category": "all",
       "url": "https://store.steampowered.com/app/1799840"
+    },
+    {
+      "id": 2288340,
+      "name": "ACE COMBAT 8: WINGS OF THEVE",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/2288340"
+    },
+    {
+      "id": 3156770,
+      "name": "Witchfire",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/3156770"
+    },
+    {
+      "id": 4078430,
+      "name": "STAR WARS: Galactic Racer™",
+      "released": null,
+      "background_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/e1017a02f2a3747c9059d255136fa1331e189b16/header_alt_assets_0.jpg?t=1797531228",
+      "genres": [
+        "Specials"
+      ],
+      "category": "all",
+      "url": "https://store.steampowered.com/app/4078430"
     }
   ]
 }
